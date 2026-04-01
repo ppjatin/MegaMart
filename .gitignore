@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Angular
+mega-mart-ui/node_modules/
+mega-mart-ui/dist/
+mega-mart-ui/.angular/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Secrets
+appsettings.Production.json
