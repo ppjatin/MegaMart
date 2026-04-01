@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: 'https://megamart-api.onrender.com/api'
+  apiUrl: 'https://megamart-api-3kxd.onrender.com/api'
 };
