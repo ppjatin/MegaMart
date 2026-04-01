@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: megamart-api
+    runtime: docker
+    dockerfilePath: ./MegaMart.API/Dockerfile
+    dockerContext: ./MegaMart.API
+    plan: free
+    envVars:
+      - key: ConnectionStrings__DefaultConnection
+        sync: false
+      - key: Jwt__Key
+        sync: false
+      - key: Jwt__Issuer
+        value: MegaMartAPI
+      - key: Jwt__Audience
+        value: MegaMartApp
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
